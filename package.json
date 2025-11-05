@@ -1,0 +1,23 @@
+{
+  "name": "e2e-playwright-cucumber",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1"
+  }
+}
